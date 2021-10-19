@@ -1,0 +1,1 @@
+Bagian ini memuat ikhtisar dari analisis data, yang setidak-tidaknya berisikan latar belakang, tujuan, metodologi, dan hasil dari analisis data.
